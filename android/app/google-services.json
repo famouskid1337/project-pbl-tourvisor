@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "274898897226",
+    "project_id": "molten-catalyst-481410-j8",
+    "storage_bucket": "molten-catalyst-481410-j8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:274898897226:android:01dc61761f8f5ec3d259b3",
+        "android_client_info": {
+          "package_name": "com.pbl.tourvisor"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "274898897226-6mp7t2r5as3ulirvvt1dl1e2ekeqp5nm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.pbl.tourvisor",
+            "certificate_hash": "6424b030efc7df151ca7a7e6e64f0c5c5de8c5de"
+          }
+        },
+        {
+          "client_id": "274898897226-8ps283gqgrr4km3ui1rpknh1tjjae0gm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYnZLDp0y5QCY1Ne5rdmbj4zvbTkaVMwY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "274898897226-8ps283gqgrr4km3ui1rpknh1tjjae0gm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "274898897226-dkrp1cbl34t1rqoiu27p6ti52tf55vq4.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.pbl.tourvisorApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
